@@ -1,0 +1,15 @@
+# This will be organized later
+
+### First the simplified class diagram of the truffle package
+
+![BlockchainClassDiagramContractsSimplified](https://user-images.githubusercontent.com/36553777/102028241-1d90f400-3da1-11eb-824a-8aade5d80e27.png)
+
+## /* -------------------------------------------------------------------------- */
+### Then the completed class diagram of the truffle package
+
+![BlockchainClassDiagramContractsFull](https://user-images.githubusercontent.com/36553777/102028258-2bdf1000-3da1-11eb-944e-8a9a7722119b.png)
+
+## /* -------------------------------------------------------------------------- */
+### Then the state machine diagram which represents the loan state transition
+
+![BlockchainLoanStateMachine](https://user-images.githubusercontent.com/36553777/102028269-3b5e5900-3da1-11eb-934d-f57779233934.png)
