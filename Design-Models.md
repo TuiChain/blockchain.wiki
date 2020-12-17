@@ -5,6 +5,12 @@
 
 ![BlockchainPackageDiagram](https://user-images.githubusercontent.com/36553777/102489027-d5a1f380-4064-11eb-80d8-5612a980f795.png)
 
+## /* -------------------------------------------------------------------------- */
+### Public Interface of the contracts
+
+![BlockchainClassDiagramContractsPublicInterface](https://user-images.githubusercontent.com/36553777/102489412-53fe9580-4065-11eb-97d9-34ba41672bda.png)
+
+## /* -------------------------------------------------------------------------- */
 ### The Simplified class diagram of the truffle package
 
 ![BlockchainClassDiagramContractsSimplified](https://user-images.githubusercontent.com/36553777/102028241-1d90f400-3da1-11eb-824a-8aade5d80e27.png)
