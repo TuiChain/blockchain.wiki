@@ -13,3 +13,8 @@
 ### Then the state machine diagram which represents the loan state transition
 
 ![BlockchainLoanStateMachine](https://user-images.githubusercontent.com/36553777/102028269-3b5e5900-3da1-11eb-934d-f57779233934.png)
+
+## /* -------------------------------------------------------------------------- */
+### Then the class diagram of the tuichain ethereum package
+
+![BlockchainClassDiagramPythonLayer](https://user-images.githubusercontent.com/36553777/102487552-a9857300-4062-11eb-9271-e69ee9e00d0b.png)
